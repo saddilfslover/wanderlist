@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #7C6EFA;
+  --color-secondary: #FA6E9A;
+  --color-background: #0A0A0F;
+  --color-surface: #13131A;
+  --color-surfaceElevated: #1C1C28;
+  --color-foreground: #F0F0FF;
+  --color-muted: #6B7280;
+  --color-border: #1E1E2E;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-error: #F87171;
+  --color-glass: #FFFFFF08;
+  --color-glassBorder: #FFFFFF15;
+}
+
+html, body {
+  background-color: #0A0A0F;
+  color: #F0F0FF;
+}
